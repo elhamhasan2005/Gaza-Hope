@@ -1,0 +1,208 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Donate | GAZA HOPE</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<button id="backToTop" class="back-to-top" aria-label="Back to top">
+    ↑
+</button>
+<body>
+
+    <header class="navbar donate-navbar">
+
+        <a href="index.html" class="logo">
+            GAZA <span>HOPE</span>
+        </a>
+
+      <nav class="site-navbar">
+    <div class="nav-container">
+
+        <a href="index.html" class="logo">
+            GAZA HOPE
+        </a>
+
+        <button class="menu-toggle" id="menuToggle" type="button">
+            ☰
+        </button>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="campaigns.html">Campaigns</a></li>
+            <li><a href="campaign-details.html">About Campaigns</a></li>
+            <li><a href="donate.html">Donate</a></li>
+        </ul>
+
+        <button class="theme-toggle">🌙 Dark Mode</button>
+
+    </div>
+</nav>
+
+    </header>
+
+    <main>
+
+        <section class="donate-hero">
+
+            <p class="section-subtitle">YOUR KINDNESS MATTERS</p>
+
+            <h1>Be Part of the Hope</h1>
+
+            <p>
+                Every act of kindness can help bring hope
+                and support to families in Gaza.
+            </p>
+
+        </section>
+
+
+        <!-- Donation Section -->
+        <section class="donate-section">
+
+            <!-- Left Side: Image and Text -->
+            <div class="donate-visual">
+
+                <img
+                    src="images/donation-side.png"
+                    alt="Illustrative humanitarian assistance scene">
+
+                <div class="donate-visual-overlay">
+
+                    <span>STAND WITH GAZA</span>
+
+                    <h2>Together, We Bring Hope.</h2>
+
+                    <p>
+                        Every family deserves food, clean water,
+                        shelter, and care.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- Right Side: Donation Form -->
+            <div class="donate-form-container">
+
+                <h2>Donation Form</h2>
+
+                <p class="form-description">
+                    Fill in the information below.
+                </p>
+
+                <form id="donationForm">
+
+                    <div class="form-group">
+
+                        <label for="fullName">Full Name</label>
+
+                        <input
+                            type="text"
+                            id="fullName"
+                            name="fullName"
+                            placeholder="Enter your full name"
+                            required>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="email">Email Address</label>
+
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="Enter your email address"
+                            required>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="campaign">Choose a Campaign</label>
+
+                        <select
+                            id="campaign"
+                            name="campaign"
+                            required>
+
+                            <option value="">Select a campaign</option>
+
+                            <option value="Food Support">
+                                Food Support
+                            </option>
+
+                            <option value="Clean Water">
+                                Clean Water
+                            </option>
+
+                            <option value="Family Support">
+                                Family Support
+                            </option>
+
+                            <option value="Medical Support">
+                                Medical Support
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="amount">
+                            Donation Amount (Demo)
+                        </label>
+
+                        <input
+                            type="number"
+                            id="amount"
+                            name="amount"
+                            placeholder="Enter an amount"
+                            min="1"
+                            required>
+
+                    </div>
+
+
+                    <button type="submit" class="submit-btn">
+                        Submit Demo
+                    </button>
+
+                    <p
+                        id="formMessage"
+                        class="form-message"
+                        aria-live="polite">
+                    </p>
+
+                </form>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer>
+        <p>GAZA HOPE - Together, We Bring Hope.</p>
+    </footer>
+
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
+

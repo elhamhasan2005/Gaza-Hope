@@ -1,0 +1,124 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campaigns | GAZA HOPE</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<button id="backToTop" class="back-to-top" aria-label="Back to top">
+    ↑
+</button>
+<body>
+
+<header class="site-navbar">
+    <nav class="nav-container">
+
+    <a href="index.html" class="logo">GAZA HOPE</a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation menu">
+        ☰
+    </button>
+
+    <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="campaigns.html">Campaigns</a></li>
+        <li><a href="campaign-details.html">About Campaigns</a></li>
+        <li><a href="donate.html">Donate</a></li>
+    </ul>
+
+    <button class="theme-toggle">🌙 Dark Mode</button>
+
+</nav>
+    </nav>
+</header>
+
+<main>
+    <section class="campaigns-section">
+
+        <div class="section-heading">
+            <span class="subtitle">TOGETHER FOR GAZA</span>
+            <h1>Our Campaigns</h1>
+            <p>
+                Every contribution can make a difference.
+                Explore our campaigns and stand with Gaza.
+            </p>
+        </div>
+
+        <div class="campaign-controls">
+            <input
+                type="text"
+                id="campaignSearch"
+                placeholder="Search for a campaign..."
+                aria-label="Search campaigns"
+            >
+
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="food">Food</button>
+                <button class="filter-btn" data-filter="water">Water</button>
+                <button class="filter-btn" data-filter="shelter">Shelter</button>
+                <button class="filter-btn" data-filter="medical">Medical</button>
+            </div>
+        </div>
+
+        <p id="noCampaigns" class="no-campaigns">
+            No campaigns found.
+        </p>
+
+        <div class="campaigns-container">
+
+            <article class="campaign-card" data-category="food">
+                <img src="images/food.jpg" alt="Food support campaign">
+                <div class="campaign-content">
+                    <span class="campaign-category">Food</span>
+                    <h2>Food for Families</h2>
+                    <p>Help provide essential food supplies to families in need across Gaza.</p>
+                    <a href="campaign-details.html" class="campaign-link">Learn More →</a>
+                </div>
+            </article>
+
+            <article class="campaign-card" data-category="water">
+                <img src="images/water.jpg" alt="Water support campaign">
+                <div class="campaign-content">
+                    <span class="campaign-category">Water</span>
+                    <h2>Water for Life</h2>
+                    <p>Support access to clean and safe drinking water for families.</p>
+                    <a href="campaign-details.html" class="campaign-link">Learn More →</a>
+                </div>
+            </article>
+
+            <article class="campaign-card" data-category="shelter">
+                <img src="images/shelter.jpg" alt="Shelter support campaign">
+                <div class="campaign-content">
+                    <span class="campaign-category">Shelter</span>
+                    <h2>Hope and Shelter</h2>
+                    <p>Help families access basic shelter and essential living supplies.</p>
+                    <a href="campaign-details.html" class="campaign-link">Learn More →</a>
+                </div>
+            </article>
+
+            <article class="campaign-card" data-category="medical">
+                <img src="images/medical.jpg" alt="Medical support campaign">
+                <div class="campaign-content">
+                    <span class="campaign-category">Medical</span>
+                    <h2>Medical Care for Gaza</h2>
+                    <p>Support medical supplies and essential healthcare needs.</p>
+                    <a href="campaign-details.html" class="campaign-link">Learn More →</a>
+                </div>
+            </article>
+
+        </div>
+    </section>
+</main>
+
+<footer>
+    <p>© 2026 GAZA HOPE. Together, We Bring Hope.</p>
+</footer>
+
+</body>
+</html>
+
